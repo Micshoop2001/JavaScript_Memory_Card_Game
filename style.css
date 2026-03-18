@@ -1,0 +1,24 @@
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  background: purple;
+}
+
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  background: blue;
+  color: transparent;
+  font-size: 2rem;
+  width: 100px;
+  height: 100px;
+}
+.card.flipped {
+  color: white;
+}
